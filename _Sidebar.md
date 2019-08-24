@@ -1,5 +1,5 @@
-[Menu](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki)
+[Home](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki)
 ### API
-[Events](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki/Events)
+* [Events](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki/Events)
 
-[Methods](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki/Methods)
+* [Methods](https://github.com/spigot-gillesm/CombatDetectorAPI/wiki/Methods)
