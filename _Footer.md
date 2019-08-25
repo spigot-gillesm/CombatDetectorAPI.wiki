@@ -1,1 +1,1 @@
-This is the wiki of CombatDetectorAPI
+This is the wiki of [CombatDetectorAPI](https://www.spigotmc.org/resources/combatdetectorapi.70752/)
