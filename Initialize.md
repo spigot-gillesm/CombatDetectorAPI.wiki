@@ -28,6 +28,16 @@ There are 3 ways of calling the initialize function:
 
 ### Example
 ```java
+@Override
+public void onEnable() {
+
+        /*
+        * Put the rest of your
+        * stuff wherever you want
+        */
+
         CombatDetectorAPI.initialize(1L, false);
+
+}
 ```
 In this example, the players in combat are check every tick and potion interactions wont set players in combat
