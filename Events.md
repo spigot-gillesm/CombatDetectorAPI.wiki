@@ -3,6 +3,7 @@
 CombatDetectorAPI uses an event system providing you a very easy way to create functionalities based on the API. With such a system, you just have to call the event just like any other event; the rest is completely up to you.
 
 ## How to use ?
+Please read the initialize section before
 
 As explained above, you just have to call the event like any other. Here are the 2 different events:
 * PlayerEnterCombatEvent
@@ -39,6 +40,26 @@ private void onPlayerJoinCombat(PlayerEnterCombatEvent event) {
 
 	} else
 		player.sendMessage(ChatColor.GREEN + "Fight, kill, but don't hurt yourself");
+
+}
+```
+
+### PlayerLeaveCombatEvent
+A player is considered out of combat when the following occurs:
+* A player hasn't triggered the PlayerEnterCombatEvent for 10 secs (will be later customizable in the initialize function)
+* A player has been manually removed from combat through the removePlayer(Player) function
+
+***
+
+* event.getPlayer() returns the player involved in this event
+* PlayerLeaveCombatEvent is not cancellable
+
+Here is an example of how to use this event:
+```java
+@EventHandler
+private void onPlayerLeaveCombat(PlayerLeaveCombatEvent event) {
+
+	event.getPlayer().sendMessage(ChatColor.GREEN + "Still alive ?");
 
 }
 ```
