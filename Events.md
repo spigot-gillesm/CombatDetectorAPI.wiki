@@ -31,7 +31,7 @@ Here is an example of how to use this event:
 @EventHandler
 private void onPlayerJoinCombat(PlayerEnterCombatEvent event) {
 
-	final Player player = event.getPlayer();
+        final Player player = event.getPlayer();
 
 	if(player.getGameMode() == GameMode.CREATIVE) {
 
@@ -59,7 +59,7 @@ Here is an example of how to use this event:
 @EventHandler
 private void onPlayerLeaveCombat(PlayerLeaveCombatEvent event) {
 
-	event.getPlayer().sendMessage(ChatColor.GREEN + "Still alive ?");
+        event.getPlayer().sendMessage(ChatColor.GREEN + "Still alive ?");
 
 }
 ```
