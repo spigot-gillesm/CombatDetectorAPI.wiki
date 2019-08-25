@@ -7,6 +7,7 @@ CombatDetectorAPI uses an event system providing you a very easy way to create f
 As explained above, you just have to call the event like any other. Here are the 2 different events:
 * PlayerEnterCombatEvent
 * PlayerLeaveCombatEvent
+
 These 2 events are pretty self explanatory
 
 ### PlayerEnterCombatEvent
