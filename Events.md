@@ -12,7 +12,7 @@ As explained above, you just have to call the event like any other. Here are the
 These 2 events are pretty self explanatory
 
 ### PlayerEnterCombatEvent
-A player is, depending on the settings you chose in the initialize, considered in combat when the following occurs:
+A player is, depending on the settings you chose in the initialize function, considered in combat when the following occurs:
 * A player damages another entity by punching (with or without an item in main hand) it
 * A player is punched by another entity (with or without an item in main hand)
 * A player hits another entity with a projectile
